@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0131-palindrome-partitioning) |
 | [0410-split-array-largest-sum](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0410-split-array-largest-sum) |
 | [0542-01-matrix](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0542-01-matrix) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Greedy
 |  |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0743-network-delay-time](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -176,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -195,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0841-keys-and-rooms](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0841-keys-and-rooms) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1971-find-if-path-exists-in-graph) |
@@ -205,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/padmeshbhat/DSA-solved-problems/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
